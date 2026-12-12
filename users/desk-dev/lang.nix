@@ -8,7 +8,8 @@ in
     # Python
     python3
     # Node.js
-    nodejs_latest
+    nodejs
+    pnpm
     #jdk21
     jdk21
     #maven
@@ -27,10 +28,10 @@ in
     # Java 21
     JAVA_HOME = "${pkgs.jdk21}/lib/openjdk";
 
-    # Gradle home 
-    GRADLE_HOME="${pkgs.gradle}/lib/gradle";
+    # Gradle home
+    GRADLE_HOME = "${pkgs.gradle}/lib/gradle";
 
     # Maven home
-    MVN_HOME="${pkgs.maven}/maven";
+    MVN_HOME = "${pkgs.maven}/maven";
   };
 }

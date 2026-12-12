@@ -79,6 +79,7 @@ in
 {
   imports = [
     /etc/nixos/hardware-configuration.nix
+    inputs.umbriel.nixosModules.default
     ./custom.nix
     ../print-client.nix
     # ./k3s-worker.nix
@@ -205,6 +206,7 @@ in
   };
   programs.niri.enable = true;
   programs.labwc.enable = true;
+  programs.umbriel.enable = true;
 
   i18n.defaultLocale = "en_US.UTF-8";
 
@@ -313,6 +315,8 @@ in
     ++ (with inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}; [
       opencode
       pi
+      copilot-cli
+      antigravity-cli
     ]);
 
   # Exclude unnecessary/heavy default packages

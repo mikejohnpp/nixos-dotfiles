@@ -10,6 +10,7 @@
     ./../../modules/home-manager/default.nix
     ./../../modules/home-manager/niri.nix
     ./../../modules/home-manager/labwc.nix
+    ./../../modules/home-manager/umbriel.nix
     ./../../modules/home-manager/firefox.nix
     ./../../modules/home-manager/zathura.nix
     ./../../modules/home-manager/neovim.nix
@@ -32,6 +33,8 @@
   home.username = "mikejohnp";
   home.homeDirectory = "/home/mikejohnp";
   home.stateVersion = "26.05";
+
+  wayland.systemd.target = "umbriel-session.target";
 
   home.pointerCursor = {
     enable = true;
@@ -62,6 +65,7 @@
   within.alacritty.enable = true;
   within.niri.enable = true;
   within.labwc.enable = true;
+  within.umbriel.enable = true;
   within.noctalia.enable = true;
   within.satty.enable = true;
   within.mpv.enable = true;

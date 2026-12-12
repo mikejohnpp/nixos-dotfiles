@@ -1,0 +1,292 @@
+[general]
+xwayland = true
+xwayland_xsettings = true
+
+[output.eDP-1]
+mode = "1920x1080@60"
+scale = 1.0
+position = [0, 0]
+workspaces = 5
+
+[output.HDMI-A-1]
+mode = "1920x1080@120"
+scale = 1.0
+position = [1920, 0]
+workspaces = 5
+
+[[workspace]]
+index = 1
+output = "eDP-1"
+layout.mode = "dwindle"
+
+[[workspace]]
+index = 1
+output = "HDMI-A-1"
+layout.mode = "dwindle"
+
+[input.keyboard]
+layout = "us"
+repeat_rate = 35
+repeat_delay = 200
+numlock_toggle = true
+
+[input.touchpad]
+tap = true
+natural_scroll = true
+
+[input.focus]
+follows_mouse = "off"
+
+[layout]
+mode = "scrolling"
+gap = 5
+extent_presets = [0.33333, 0.5, 0.66667]
+
+[layout.scrolling]
+default_extent_fraction = 0.5
+center_focused = "on_overflow"
+center_underfull_strip = true
+
+[appearance]
+prefer_no_csd = true
+border_width = 2
+outer_border_width = 0
+corner_radius = 5
+
+[appearance.shadow]
+enabled = false
+
+[appearance.blur]
+enabled = true
+client_requests = false
+optimized = false
+passes = 3
+radius = 5
+noise = 0.02
+saturation = 1.0
+
+[colors.border]
+focused = "#CDD6F4FF"
+unfocused = "#00000000"
+outer = "#00000000"
+
+[overview]
+close_buttons = false
+shortcuts = false
+
+[keybinds]
+"Mod+Return" = { action = "spawn ghostty", repeat = false }
+"Mod+Q" = { action = "window-close", repeat = false }
+"Mod+Shift+Slash" = "cheatsheet-toggle"
+"Mod+Escape" = "shortcuts-inhibit-toggle"
+"Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+"Mod+Shift+E" = "session-quit"
+"Ctrl+Alt+Delete" = "session-quit"
+
+"Mod+E" = "spawn dolphin"
+"Mod+B" = "spawn firefox"
+"Mod+D" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+Space" = "spawn noctalia msg panel-toggle clipboard"
+"Mod+T" = { action = "spawn vicinae vicinae://launch/core/search-emojis", repeat = false }
+"Mod+F2" = "spawn wl-mirror \"$(umbriel outputs --json | jq -r '.[] | select(.focused) | .name')\""
+"Mod+Shift+F1" = "output-disable eDP-1"
+"Mod+F1" = "output-enable eDP-1"
+
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioMicMute" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioStop" = { action = "spawn playerctl stop", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+"Mod+O" = { action = "overview-toggle", repeat = false }
+"Mod+Ctrl+1" = "workspace-set-layout scrolling"
+"Mod+Ctrl+2" = "workspace-set-layout dwindle"
+"Mod+Ctrl+3" = "workspace-set-layout master"
+"Mod+Ctrl+4" = "workspace-set-layout stacking"
+"Mod+Left" = "window-focus-left"
+"Mod+Down" = "window-focus-down"
+"Mod+Up" = "window-focus-up"
+"Mod+Right" = "window-focus-right"
+"Mod+H" = "window-focus-left"
+"Mod+J" = "window-focus-or-workspace-down"
+"Mod+K" = "window-focus-or-workspace-up"
+"Mod+L" = "window-focus-right"
+
+"Mod+Ctrl+Left" = "column-move-left"
+"Mod+Ctrl+Down" = "window-move-down"
+"Mod+Ctrl+Up" = "window-move-up"
+"Mod+Ctrl+Right" = "column-move-right"
+"Mod+Ctrl+H" = "column-move-left"
+"Mod+Ctrl+J" = "window-move-or-workspace-down"
+"Mod+Ctrl+K" = "window-move-or-workspace-up"
+"Mod+Ctrl+L" = "column-move-right"
+"Mod+Home" = "column-focus-first"
+"Mod+End" = "column-focus-last"
+"Mod+Ctrl+Home" = "column-move-to-first"
+"Mod+Ctrl+End" = "column-move-to-last"
+
+"Mod+Shift+Left" = "output-focus-left"
+"Mod+Shift+Down" = "output-focus-down"
+"Mod+Shift+Up" = "output-focus-up"
+"Mod+Shift+Right" = "output-focus-right"
+"Mod+Shift+H" = "output-focus-left"
+"Mod+Shift+J" = "output-focus-down"
+"Mod+Shift+K" = "output-focus-up"
+"Mod+Shift+L" = "output-focus-right"
+"Mod+Shift+Ctrl+Left" = "column-move-to-output-left"
+"Mod+Shift+Ctrl+Down" = "column-move-to-output-down"
+"Mod+Shift+Ctrl+Up" = "column-move-to-output-up"
+"Mod+Shift+Ctrl+Right" = "column-move-to-output-right"
+"Mod+Shift+Ctrl+H" = "column-move-to-output-left"
+"Mod+Shift+Ctrl+J" = "column-move-to-output-down"
+"Mod+Shift+Ctrl+K" = "column-move-to-output-up"
+"Mod+Shift+Ctrl+L" = "column-move-to-output-right"
+
+"Mod+Page_Down" = "workspace-next"
+"Mod+Page_Up" = "workspace-previous"
+"Mod+U" = "workspace-next"
+"Mod+I" = "workspace-previous"
+"Mod+Ctrl+Page_Down" = "column-move-to-workspace-next"
+"Mod+Ctrl+Page_Up" = "column-move-to-workspace-previous"
+"Mod+Ctrl+U" = "column-move-to-workspace-next"
+"Mod+Ctrl+I" = "column-move-to-workspace-previous"
+"Mod+Shift+Page_Down" = "workspace-move-down"
+"Mod+Shift+Page_Up" = "workspace-move-up"
+"Mod+Shift+U" = "workspace-move-down"
+"Mod+Shift+I" = "workspace-move-up"
+
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+Shift+1" = "window-move-to-workspace --index 1"
+"Mod+Shift+2" = "window-move-to-workspace --index 2"
+"Mod+Shift+3" = "window-move-to-workspace --index 3"
+"Mod+Shift+4" = "window-move-to-workspace --index 4"
+"Mod+Shift+5" = "window-move-to-workspace --index 5"
+
+"Mod+BracketLeft" = "window-consume-or-expel-left"
+"Mod+BracketRight" = "window-consume-or-expel-right"
+"Mod+Comma" = "window-consume-left"
+"Mod+Period" = "window-consume-right"
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-primary-extent-back"
+"Mod+Ctrl+R" = "window-cycle-secondary-extent"
+"Mod+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
+"Mod+Minus" = "window-modify-primary-extent -0.1"
+"Mod+Equal" = "window-modify-primary-extent +0.1"
+"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.1"
+"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.1"
+"Mod+Shift+Minus" = "window-modify-height-down -0.1"
+"Mod+Shift+Equal" = "window-modify-height-down +0.1"
+"Mod+C" = "column-center"
+"Mod+V" = { action = "window-toggle-floating", repeat = false }
+"Mod+Shift+V" = { action = "window-focus-switch-floating", repeat = false }
+"Mod+W" = { action = "column-toggle-tabbed", repeat = false }
+
+"Mod+S" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"Mod+Shift+S" = { action = "spawn noctalia msg screenshot-window", repeat = false }
+"Mod+Ctrl+S" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
+"Mod+Ctrl+Shift+S" = { action = "spawn dot-screenshot monitor-all", repeat = false }
+"Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"Ctrl+Print" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
+
+"Mod+WheelDown" = { action = "workspace-next", cooldown_ms = 150 }
+"Mod+WheelUp" = { action = "workspace-previous", cooldown_ms = 150 }
+"Mod+Ctrl+WheelDown" = { action = "column-move-to-workspace-next", cooldown_ms = 150 }
+"Mod+Ctrl+WheelUp" = { action = "column-move-to-workspace-previous", cooldown_ms = 150 }
+"Mod+WheelRight" = "window-focus-right"
+"Mod+WheelLeft" = "window-focus-left"
+"Mod+Ctrl+WheelRight" = "column-move-right"
+"Mod+Ctrl+WheelLeft" = "column-move-left"
+"Mod+Shift+WheelDown" = "window-focus-right"
+"Mod+Shift+WheelUp" = "window-focus-left"
+
+"Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
+"Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
+"Mod+Tab" = "scratchpad-focus-next"
+
+
+[[window_rule]]
+blur = false
+
+[[window_rule]]
+match.app_id = [
+  # "^firefox$",
+  "^dev[.]zed[.]Zed$",
+  "^(code|Code|com[.]visualstudio[.]code)$",
+  "^com[.]mitchellh[.]ghostty$",
+  "^dev[.]noctalia[.]Noctalia$",
+  "^org[.]kde[.]dolphin$",
+]
+blur = true
+blur_client_requests = false
+opacity = 0.9
+
+[[window_rule]]
+match.app_id = ["^Pinentry-gtk$", "^Tk$", "^mpv$", "^wev$", "^xarchiver$"]
+default_floating = true
+
+[[window_rule]]
+match.app_id = "^gimp$"
+match.title = "^Preferences$"
+default_floating = true
+
+[[window_rule]]
+match.app_id = "^soffice$"
+match.title = "^Text Import"
+default_floating = true
+
+[[window_rule]]
+match.app_id = "^thunar$"
+match.title = "^Rename "
+default_floating = true
+
+[[window_rule]]
+match.app_id = "^virt-manager$"
+match.title = " - Connection Details$"
+default_floating = true
+
+[[window_rule]]
+match.app_id = "firefox$"
+match.title = "^(Picture-in-Picture|Library|About Mozilla Firefox)$"
+default_floating = true
+
+[[window_rule]]
+match.app_id = "^org[.]pwmt[.]zathura$"
+default_floating = false
+default_scrolling_extent = 0.5
+
+[[window_rule]]
+match.app_id = "^dot[.]floating[.](ghostty|thunar)$"
+default_floating = true
+default_floating_size = { width = 0.333, height = 0.5 }
+
+[[window_rule]]
+match.app_id = "^com[.]gabm[.]satty$"
+default_floating = true
+default_floating_size_px = { width = 730, height = 300 }
+
+[[window_rule]]
+match.app_id = "^KeePassXC$"
+block_capture = true
+
+[[window_rule]]
+match.app_id = "^dev[.]noctalia[.]Noctalia$"
+default_floating = true
+default_floating_size_px = { width = 1020, height = 900 }
+
+[[layer_rule]]
+match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$"
+blur = true
+blur_ignore_alpha = 0.6
+blur_popups = true
+blur_optimized = false

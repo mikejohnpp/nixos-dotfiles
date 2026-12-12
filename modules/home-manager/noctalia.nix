@@ -16,6 +16,7 @@ in
   config = mkIf cfg.enable {
     programs.noctalia = {
       enable = true;
+      systemd.enable = true;
     };
     home.file.".config/noctalia/config.toml".source = ../../config/noctalia/config.toml;
 

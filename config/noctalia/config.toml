@@ -2,7 +2,7 @@
 enable_overdrive = true
 
 [bar.default]
-background_opacity = 1.0
+background_opacity = 0.75
 border = "on_error"
 capsule_padding = 10.0
 capsule_thickness = 0.99999998137354851
