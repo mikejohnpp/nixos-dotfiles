@@ -181,14 +181,14 @@ in
     desktopManager.plasma6.enable = true;
 
     displayManager = {
-      defaultSession = lib.mkForce "plasma";
+      defaultSession = lib.mkForce "umbriel";
 
       plasma-login-manager = {
-        enable = true;
+        enable = false;
       };
 
       sddm = {
-        enable = false;
+        enable = true;
         extraPackages = [
           custom-sddm-astronaut
         ];
@@ -199,7 +199,7 @@ in
             Current = "sddm-astronaut-theme";
           };
         };
-        wayland.enable = true;
+        wayland.enable = false;
 
       };
     };
@@ -359,7 +359,6 @@ in
     enable = true;
     alsa.enable = true;
     pulse.enable = true;
-    jack.enable = true;
     wireplumber.enable = true;
   };
 

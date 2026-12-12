@@ -1,4 +1,6 @@
 [general]
+autostart = ["noctalia"]
+show_cheatsheet = false
 xwayland = true
 xwayland_xsettings = true
 
