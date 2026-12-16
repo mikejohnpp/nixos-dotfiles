@@ -1,0 +1,76 @@
+/* Minimal-Arc inspired color-only theme (Light & Dark)
+ * Preserves 100% of Firefox's native layout and Vertical Tabs.
+ */
+
+:root {
+  /* Light mode (Minimal-Arc #f1f1fa) */
+  --arc-bg: #f1f1fa;
+  --arc-surface: #e6e6f2;
+  --arc-surface-elevated: #ffffff;
+  --arc-hover: #dcdceb;
+  --arc-active: #d0d0e4;
+  --arc-border: #d5d5e5;
+  --arc-text: #1e1e28;
+  --arc-text-muted: #5c5c70;
+  --arc-accent: #5b5bd6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Dark mode (Minimal-Arc #262629) */
+    --arc-bg: #262629;
+    --arc-surface: #303034;
+    --arc-surface-elevated: #1e1e21;
+    --arc-hover: #38383d;
+    --arc-active: #424248;
+    --arc-border: #3a3a40;
+    --arc-text: #ececf1;
+    --arc-text-muted: #a1a1aa;
+    --arc-accent: #8b8bf5;
+  }
+}
+
+:root {
+  /* Window & Toolbar */
+  --lwt-accent-color: var(--arc-bg) !important;
+  --lwt-text-color: var(--arc-text) !important;
+  --toolbar-bgcolor: var(--arc-bg) !important;
+  --toolbar-color: var(--arc-text) !important;
+  --chrome-content-separator-color: var(--arc-border) !important;
+
+  /* Tabs & Vertical Tabs Sidebar */
+  --tab-selected-bgcolor: var(--arc-surface-elevated) !important;
+  --tab-selected-textcolor: var(--arc-text) !important;
+  --tab-hover-background-color: var(--arc-hover) !important;
+  --sidebar-background-color: var(--arc-bg) !important;
+  --sidebar-text-color: var(--arc-text) !important;
+  --lwt-sidebar-background-color: var(--arc-bg) !important;
+  --lwt-sidebar-text-color: var(--arc-text) !important;
+
+  /* URL Bar */
+  --toolbar-field-background-color: var(--arc-surface) !important;
+  --toolbar-field-color: var(--arc-text) !important;
+  --toolbar-field-border-color: transparent !important;
+  --toolbar-field-focus-background-color: var(--arc-surface-elevated) !important;
+  --toolbar-field-focus-color: var(--arc-text) !important;
+  --focus-outline-color: var(--arc-accent) !important;
+
+  /* Buttons & Popups */
+  --button-hover-bgcolor: var(--arc-hover) !important;
+  --button-active-bgcolor: var(--arc-active) !important;
+  --toolbarbutton-hover-background: var(--arc-hover) !important;
+  --toolbarbutton-active-background: var(--arc-active) !important;
+  --arrowpanel-background: var(--arc-surface-elevated) !important;
+  --arrowpanel-color: var(--arc-text) !important;
+  --arrowpanel-border-color: var(--arc-border) !important;
+}
+
+#navigator-toolbox,
+#nav-bar,
+#PersonalToolbar,
+#TabsToolbar,
+#sidebar-box,
+#sidebar-main {
+  background-color: var(--arc-bg) !important;
+  color: var(--arc-text) !important;
+}

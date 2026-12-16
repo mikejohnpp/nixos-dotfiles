@@ -16,16 +16,6 @@ scale = 1.0
 position = [1920, 0]
 workspaces = 5
 
-[[workspace]]
-index = 1
-output = "eDP-1"
-layout.mode = "dwindle"
-
-[[workspace]]
-index = 1
-output = "HDMI-A-1"
-layout.mode = "dwindle"
-
 [input.keyboard]
 layout = "us"
 repeat_rate = 35
@@ -289,6 +279,6 @@ default_floating_size_px = { width = 1020, height = 900 }
 [[layer_rule]]
 match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$"
 blur = true
-blur_ignore_alpha = 0.6
+blur_ignore_alpha = 0.4
 blur_popups = true
 blur_optimized = false
