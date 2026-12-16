@@ -11,11 +11,6 @@
     enable = true;
     policies = {
       ExtensionSettings = {
-        "{cebd391d-f568-473f-bb6e-698d08ec81ec}" = {
-          installation_mode = "normal_installed";
-          install_url = "https://addons.mozilla.org/firefox/downloads/file/4569798/tokyo_night_dark_theme-2.7.xpi";
-          private_browsing = true;
-        };
         "adguardadblocker@adguard.com" = {
           installation_mode = "normal_installed";
           install_url = "https://addons.mozilla.org/firefox/downloads/latest/adguard-adblocker/latest.xpi";
@@ -37,10 +32,10 @@
         "browser.download.panel.shown" = true;
         "identity.fxaccounts.enabled" = false;
         "signon.rememberSignons" = false;
-        "browser.theme.toolbar-theme" = 0;
+        "browser.theme.toolbar-theme" = 2;
         "toolkit.legacyUserProfileCustomizations.stylesheets" = true;
       };
-      userChrome = "";
+      userChrome = builtins.readFile ../../config/firefox/userChrome.css;
     };
   };
 }

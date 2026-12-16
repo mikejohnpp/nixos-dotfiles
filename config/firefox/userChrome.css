@@ -31,11 +31,21 @@
 }
 
 :root {
-  /* Window & Toolbar */
+  /* Window & Toolbar (including Firefox 160+ Vertical Tabs toolbox vars) */
   --lwt-accent-color: var(--arc-bg) !important;
+  --lwt-accent-color-inactive: var(--arc-bg) !important;
+  --lwt-frame: var(--arc-bg) !important;
   --lwt-text-color: var(--arc-text) !important;
   --toolbar-bgcolor: var(--arc-bg) !important;
   --toolbar-color: var(--arc-text) !important;
+  --toolbox-bgcolor: var(--arc-bg) !important;
+  --toolbox-bgcolor-inactive: var(--arc-bg) !important;
+  --toolbox-textcolor: var(--arc-text) !important;
+  --toolbox-textcolor-inactive: var(--arc-text-muted) !important;
+  --toolbox-background-color: var(--arc-bg) !important;
+  --toolbox-background-color-inactive: var(--arc-bg) !important;
+  --toolbox-text-color: var(--arc-text) !important;
+  --toolbox-text-color-inactive: var(--arc-text-muted) !important;
   --chrome-content-separator-color: var(--arc-border) !important;
 
   /* Tabs & Vertical Tabs Sidebar */
@@ -72,5 +82,6 @@
 #sidebar-box,
 #sidebar-main {
   background-color: var(--arc-bg) !important;
+  background-image: none !important;
   color: var(--arc-text) !important;
 }
