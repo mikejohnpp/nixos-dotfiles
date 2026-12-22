@@ -1,0 +1,19 @@
+[colors.border]
+focused = "{{colors.on_primary_container.default.hex}}"
+unfocused = "#00000000"
+outer = "#00000000"
+
+[colors.title_bar]
+background = "{{colors.surface_container.default.hex}}"
+background_unfocused = "{{colors.surface.default.hex}}"
+text = "{{colors.on_surface.default.hex}}"
+text_unfocused = "{{colors.on_surface_variant.default.hex}}"
+close = "{{colors.error.default.hex}}"
+close_glyph = "{{colors.on_error.default.hex}}"
+close_glyph_hover = "{{colors.on_error.default.hex}}"
+maximize = "{{colors.primary.default.hex}}"
+maximize_glyph = "{{colors.on_primary.default.hex}}"
+maximize_glyph_hover = "{{colors.on_primary.default.hex}}"
+minimize = "{{colors.secondary.default.hex}}"
+minimize_glyph = "{{colors.on_secondary.default.hex}}"
+minimize_glyph_hover = "{{colors.on_secondary.default.hex}}"

@@ -25,6 +25,12 @@ in
 
     home.file.".config/noctalia/templates/niri.conf".source = ../../config/noctalia/templates/niri.conf;
 
+    home.file.".config/noctalia/templates/umbriel.toml".source =
+      ../../config/noctalia/templates/umbriel.toml;
+
+    home.file.".config/noctalia/templates/umbriel-light.toml".source =
+      ../../config/noctalia/templates/umbriel-light.toml;
+
     home.file.".config/noctalia/templates/zathura-dark.theme".source =
       ../../config/noctalia/templates/zathura-dark.theme;
 
